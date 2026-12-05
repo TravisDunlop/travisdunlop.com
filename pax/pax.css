@@ -100,3 +100,9 @@ nav a[aria-current=page]{background:var(--ink);color:var(--bg)}
 .top.slim a{color:#fff;text-decoration:none}
 .top.slim h1{font-size:clamp(28px,4.5vw,40px)}
 .top.slim p{margin:2px 0 0}
+.mapfigs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:18px;margin-top:16px}
+.mapfigs figure{margin:0;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+.mapfigs img{display:block;width:100%;height:auto}
+.mapfigs a:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.mapfigs figcaption{padding:10px 14px;font-size:14px;color:var(--soft)}
+.mapfigs figcaption b{display:block;color:var(--ink);font-size:16px}
