@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Look · PAX Unplugged 2026 Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="/pax/pax.css">
+</head>
+<body>
+
+<header class="band top slim">
+  <div class="wrap" style="display:block">
+    <h1><a href="/pax">Travis's PAX Unplugged guide</a></h1>
+    <p>Philadelphia Convention Center · Dec 4–6, 2026</p>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="wrap">
+  <a href="/pax">Overview</a><a href="/pax/first-look" aria-current="page">First Look</a><a href="/pax/expo">Expo Hall</a><a href="/pax/events">Events</a><a href="/pax/maps">Maps</a><a href="/pax/sources">Sources</a>
+</div></nav>
+
+<section class="band" id="first-look">
+  <div class="wrap">
+    <h2>First Look: start with the boxes in your weight range</h2>
+    <p class="lede">74 games, mostly imports from SPIEL Essen and Tokyo Game Market. Bars show BGG complexity on a 1–5 scale, and the shaded band is my range (about 2.2–3.3).</p>
+    <div class="facts">
+      <div class="fact"><b>Terrace Ballroom</b><span>Up the escalators from the North Broad St entrance</span></div>
+      <div class="fact"><b>9am–midnight</b><span>Fri &amp; Sat (opens an hour before the expo)</span></div>
+      <div class="fact"><b>9am–6pm</b><span>Sunday</span></div>
+      <div class="fact"><b>150+ tables</b><span>about 3 copies of most games</span></div>
+    </div>
+    <p class="note">No dedicated teachers: an Enforcer covers each zone of 5–6 games, so read the rules at the table or flag one down. Go at 9am to beat the crowd.</p>
+
+    <div class="shelf" aria-label="Complexity of First Look games">
+      <div class="sweetlab"><i></i>My sweet spot · only games with a published weight are shown</div>
+      <div id="shelf"></div>
+      <div class="axis"><span></span><div class="ticks" id="ticks"></div><span></span></div>
+    </div>
+
+    <h3 style="margin-top:28px">My shortlist</h3>
+    <p class="note">Mid-weight games first, then a few lighter ones. Gold border means play this first.</p>
+    <div class="grid" id="flGrid"></div>
+
+    <h3 style="margin-top:32px">All 74 First Look games</h3>
+    <p class="note">Ratings are average BGG scores, not weights. "Buy" shows where to buy it at the show: Zulu's (booth GH-63A), Ninja Star (GH-43A), or the publisher's own booth.</p>
+    <div class="filters" role="group" aria-label="Filter games">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="fit" aria-pressed="false">Mid-weight</button>
+      <button type="button" data-f="light" aria-pressed="false">Lighter</button>
+      <button type="button" data-f="buy" aria-pressed="false">Buyable here</button>
+      <button type="button" data-f="want" aria-pressed="false">Want to play</button>
+      <button type="button" data-f="played" aria-pressed="false">Played</button>
+    </div>
+    <div class="scroll">
+      <table class="stack full">
+        <thead><tr><th>Game</th><th>Rating</th><th>Weight</th><th>Buy</th><th>Mine</th></tr></thead>
+        <tbody id="allRows"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<script src="/pax/pax.js"></script>
+</body>
+</html>
