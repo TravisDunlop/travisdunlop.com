@@ -9,18 +9,18 @@ const W={"Tideward":2.0,"Drops of Evil":2.5,"Caribe":2.56,"Timespan":2.78,"The G
 const EST={"Queen Alice":"Mid-heavy","Class of '89":"Medium","Greylune":"Mid (worker placement)","Valley of Sky Lanterns":"Mid (60–90 min)","LOTR: Return of the King Trick-Taking":"Light (trick-taker)","Trick of Balance":"Light (trick-taker)","Trick Stakes":"Light (trick-taker)","Word Buffet":"Light (word game)","Trencadís: A Mosaic of Words":"Light (word game)"};
 const COL=["#3d7bd9","#d93a2b","#2f8f5b","#c27a2c","#8a4fd1","#3fa7b5","#d0679b","#7a6a52","#4a6fd1","#b8452f","#5a5a70"];
 const games=[
- {id:"caribe",n:"Caribe",pub:"Buy at Zulu's",w:2.56,pl:"1–4",t:"50–100 min",d:"Rated 7.7.",pick:true},
- {id:"drops",n:"Drops of Evil",pub:"Horrible Guild · preorder at Zulu's",w:2.5,pl:"2–4",t:"60 min",d:"Rated 7.7.",pick:true},
- {id:"timespan",n:"Timespan",pub:"Alion · buy at Zulu's",w:2.78,pl:"1–5",t:"90 min",d:"Rated 7.6. Mostly simultaneous turns.",pick:true},
- {id:"greylune",n:"Greylune",pub:"Sorry We Are French · buy at Zulu's",w:null,est:"Mid (worker placement)",pl:"2–4",t:"45–90 min",d:"Rated 7.7. Worker placement from the designer of Caylus."},
- {id:"northgreen",n:"Northgreen",pub:"First Look only",w:3.0,pl:"1–4",t:"60–120 min",d:"Rated 7.8."},
- {id:"oilrock",n:"Oil Rock",pub:"Cranio Creations",w:3.0,pl:"2–4",t:"90 min",d:"Rated 7.8. Best at 2–3."},
- {id:"glasgow",n:"The Glasgow Train Robbery",pub:"Buy at Zulu's",w:2.91,pl:"2 only",t:"30–45 min",d:"Rated 7.8. Two-player co-op."},
- {id:"class89",n:"Class of '89",pub:"Paverson Games · booth 2433",w:null,est:"Medium",pl:"1–4",t:"60–90 min",d:"Rated 7.4."},
- {id:"lanterns",n:"Valley of Sky Lanterns",pub:"Taiwan Boardgame Design · buy at Zulu's",w:null,est:"Mid (60–90 min)",pl:"1–4",t:"60–90 min",d:"Rated 7.7."},
- {id:"tideward",n:"Tideward",pub:"Avalon Hill (2027)",w:2.0,pl:"2–4",t:"45 min",d:"Rated 7.6. Lighter; out in 2027."},
- {id:"lotr",n:"LOTR: Return of the King Trick-Taking",pub:"First Look only",w:null,est:"Light (trick-taker)",pl:"?",t:"?",d:"Rated 7.7. Sequel to the LOTR trick-taker."},
- {id:"eterna",n:"Eternamente Temporário",pub:"Buy at Zulu's",w:null,est:"Unknown",pl:"?",t:"?",d:"Rated 9.0 (few votes)."}
+ {id:"caribe",n:"Caribe",pub:"Buy at Zulu's",w:2.56,pl:"1–4",t:"50–100 min",d:"19th-century naturalists exploring the Caribbean for rare species like flamingos and sea turtles, then publishing theories for academic prestige. Rated 7.7.",m:["Multi-use cards","Modular board","Exploration","Competitive"],pick:true},
+ {id:"drops",n:"Drops of Evil",pub:"Horrible Guild · preorder at Zulu's",w:2.5,pl:"1–4",t:"60 min",d:"Witches brewing the most potent poison: familiars gather ingredients in the forest and your lab combines them into potions. A tight, puzzly euro. Rated 7.7.",m:["Worker placement","Pattern building","Puzzle"],pick:true},
+ {id:"timespan",n:"Timespan",pub:"Alion · buy at Zulu's",w:2.78,pl:"1–5",t:"90 min",d:"Take a civilization from the stone age to the space age in 90 minutes. No combat; you build an economic engine from historic people, buildings and wonders. Rated 7.6.",m:["Engine building","Tableau","Simultaneous turns","Asymmetric civs","Low interaction"],pick:true},
+ {id:"greylune",n:"Greylune",pub:"Sorry We Are French · buy at Zulu's",w:null,est:"Mid (worker placement)",pl:"2–4",t:"45–90 min",d:"Villagers in a fantasy city, with quests and encounters on top. From the designer of Caylus; a successor to Spyrium. Rated 7.7.",m:["Worker placement","Timing","Quests","Competitive"]},
+ {id:"northgreen",n:"Northgreen",pub:"First Look only",w:3.0,pl:"1–4",t:"60–120 min",d:"Reforesting Iceland: grow crops, raise sheep and horses, lay terrain tiles and push research tracks over 9 rounds. A classic farming-style euro. Rated 7.8.",m:["Worker placement","Tile laying","Multiple paths to victory"]},
+ {id:"oilrock",n:"Oil Rock",pub:"Cranio Creations",w:3.0,pl:"2–4",t:"90 min",d:"Rival oil companies building rigs, upgrading refineries and tuning production chains on a hex map. A Marco Piola Caselli design. Rated 7.8.",m:["Rondel","Worker placement","Asymmetric powers","Production chains"]},
+ {id:"glasgow",n:"The Glasgow Train Robbery",pub:"Buy at Zulu's",w:2.91,pl:"2 only",t:"30–45 min",d:"Pull off the 1963 Great Train Robbery together: one player plans from the Glasgow side, the other executes on the train, and you can barely talk. Rated 7.8.",m:["Co-op","Asymmetric roles","Limited communication","Race the clock"]},
+ {id:"class89",n:"Class of '89",pub:"Paverson Games · booth 2433",w:null,est:"Medium",pl:"1–4",t:"25 min",d:"You run the 1989 yearbook club, filling your board with teachers and the students who match their goals. Retro 80s theme. Rated 7.4.",m:["Tile placement","Set collection","Spatial puzzle"]},
+ {id:"lanterns",n:"Valley of Sky Lanterns",pub:"Taiwan Boardgame Design · buy at Zulu's",w:null,est:"Mid (60–90 min)",pl:"1–4",t:"60–90 min",d:"A Taiwanese mining town launching sky lanterns and building railways. Draft dice from a shared board and use cards for lanterns, rails or orders. Rated 7.7.",m:["Dice drafting","Multi-use cards","Order fulfilment"]},
+ {id:"tideward",n:"Tideward",pub:"Avalon Hill (2027)",w:2.0,pl:"2–4",t:"45 min",d:"Guide baby sea turtles from nest to sea while dodging ghost crabs; the tide board rotates each round and carries everyone along. Lighter; out in 2027. Rated 7.6.",m:["Rotating board","Hidden goals","Light"]},
+ {id:"lotr",n:"LOTR: Return of the King Trick-Taking",pub:"First Look only",w:null,est:"Light (trick-taker)",pl:"1–4",t:"?",d:"The finale of the co-op LOTR trick-taking series, played as a 20-chapter campaign. Playable without the first two. Rated 7.7.",m:["Trick-taking","Co-op","Campaign"]},
+ {id:"eterna",n:"Eternamente Temporário",pub:"Buy at Zulu's",w:null,est:"Unknown",pl:"4–6",t:"40–75 min",d:"Abducted humans stuck in a series of simulations, working with temporary partners to escape. A sci-fi climbing card game. Rated 9.0 (few votes).",m:["Climbing / shedding","Shifting partners","Card game"]}
 ];
 const tag=b=>b==="Z"?"Zulu's":b==="Z-pre"?"Zulu's (preorder)":b==="NS"?"Ninja Star":b;
 const kind=n=>{const w=W[n];if(w!=null)return w>3.35?"heavy":w<2.2?"light":"fit";const e=EST[n]||"";return /Mid|Medium/.test(e)?"fit":/Light/.test(e)?"light":/heavy/i.test(e)?"heavy":"unknown"};
@@ -41,8 +41,8 @@ $("shelf").innerHTML=rated.map(([n,w],i)=>{const r=ALL.find(x=>x[0]===n);return 
 function chk(id){return `<div class="chk"><label><input type="checkbox" id="${id}-want" ${store[id+"-want"]?"checked":""}> Want</label><label><input type="checkbox" id="${id}-played" ${store[id+"-played"]?"checked":""}> Played</label></div>`}
 $("flGrid").innerHTML=games.map(g=>{const id=slug(g.n),u=(ALL.find(x=>x[0]===g.n)||[])[1];return `<article class="card${g.pick?" pick":""}">
   <h3>${esc(g.n)}</h3>
-  <div class="meta"><span class="tag">${esc(g.pub)}</span>${g.w!=null?`<span class="tag ${fits(g)?"fit":""}">Weight ${g.w.toFixed(2)}</span>`:`<span class="tag no">${esc(g.est)}</span>`}${g.pl!=="?"?`<span class="tag">${esc(g.pl)} players</span><span class="tag">${esc(g.t)}</span>`:""}</div>
-  <p>${esc(g.d)}</p>${u?`<a class="bgg" href="${BGG}${esc(u)}">View on BoardGameGeek</a>`:""}${chk(id)}</article>`}).join("");
+  <div class="meta"><span class="tag">${esc(g.pub)}</span>${g.w!=null?`<span class="tag ${fits(g)?"fit":""}">Weight ${g.w.toFixed(2)}</span>`:`<span class="tag no">${esc(g.est)}</span>`}<span class="tag">${esc(g.pl)} players</span>${g.t!=="?"?`<span class="tag">${esc(g.t)}</span>`:""}</div>
+  <p>${esc(g.d)}</p>${g.m?`<div class="meta">${g.m.map(x=>`<span class="tag mech">${esc(x)}</span>`).join("")}</div>`:""}${u?`<a class="bgg" href="${BGG}${esc(u)}">View on BoardGameGeek</a>`:""}${chk(id)}</article>`}).join("");
 
 function renderAll(){
  const rows=ALL.filter(([n,,,b])=>{const id=slug(n),k=kind(n);return filter==="all"||(filter==="fit"&&k==="fit")||(filter==="light"&&k==="light")||(filter==="buy"&&b)||(filter==="want"&&store[id+"-want"])||(filter==="played"&&store[id+"-played"])});

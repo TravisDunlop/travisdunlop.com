@@ -51,6 +51,7 @@ nav a:focus-visible{box-shadow:0 0 0 2px var(--blue)}
 .tag{font-size:13px;padding:2px 8px;border-radius:99px;background:var(--card);border:1px solid var(--line);white-space:nowrap}
 .tag.fit{background:var(--band);border-color:var(--yel)}
 .tag.no{color:var(--soft)}
+.tag.mech{background:#eef2fb;border-color:#c9d6f2;color:#2a3f6e}
 .card p{font-size:15px;margin:0}
 .card .why{color:var(--soft);font-size:14px}
 .chk{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
