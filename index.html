@@ -4,71 +4,306 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>travis dunlop</title>
-  <meta name="description" content="Travis Dunlop: Lead Software Engineer at Viking Global Investors, formerly Senior Data Scientist at Bowery Farming. Based in Brooklyn, NY." />
+  <title>Travis Dunlop</title>
+  <meta name="description" content="Travis Dunlop is a Lead Software Engineer at Viking Global Investors in Brooklyn, NY, building data platforms for investment teams." />
+  <link rel="canonical" href="https://travisdunlop.com/" />
 
-  <link rel="stylesheet" href="style.css?v=2" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://travisdunlop.com/" />
+  <meta property="og:title" content="Travis Dunlop" />
+  <meta property="og:description" content="Lead Software Engineer at Viking Global Investors, building data platforms for investment teams." />
+  <meta property="og:image" content="https://travisdunlop.com/travis-dunlop.jpg" />
+  <meta property="og:image:width" content="400" />
+  <meta property="og:image:height" content="400" />
+  <meta property="og:image:alt" content="Photo of Travis Dunlop" />
+  <meta name="twitter:card" content="summary" />
 
-  <link rel="icon" type="image/png" href="favicon-32x32.png" sizes="32x32" />
-  <link rel="icon" type="image/png" href="favicon-16x16.png" sizes="16x16" />
+  <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#151618" media="(prefers-color-scheme: dark)" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32x32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --text: #1d1e20;
+      --muted: #66676b;
+      --rule: #e4e2dc;
+      --accent: #b4431f;
+      --accent-soft: rgba(180, 67, 31, 0.28);
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Charter, "Bitstream Charter", Georgia, serif;
+      --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #151618;
+        --text: #e8e6e1;
+        --muted: #9b9a96;
+        --rule: #2c2d30;
+        --accent: #f08a62;
+        --accent-soft: rgba(240, 138, 98, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 88px 24px 48px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-soft);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      transition: text-decoration-color 0.15s ease;
+    }
+
+    a:hover {
+      text-decoration-color: currentColor;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* Intro */
+    .intro {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 32px;
+    }
+
+    .photo {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-weight: 600;
+      font-size: 44px;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      margin: 0 0 6px;
+    }
+
+    .role {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .links {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 0;
+      margin: 10px 0 0;
+      font-size: 15px;
+    }
+
+    .bio p {
+      margin: 0 0 16px;
+      font-size: 18px;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 56px;
+    }
+
+    h2 {
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 8px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .entries {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .entry {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 24px;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .entry:last-child {
+      border-bottom: none;
+    }
+
+    .when {
+      color: var(--muted);
+      font-size: 15px;
+      font-variant-numeric: tabular-nums;
+      padding-top: 2px;
+    }
+
+    .what h3 {
+      font-size: 17px;
+      font-weight: 600;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .org {
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .what p {
+      margin: 6px 0 0;
+      font-size: 16px;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 560px) {
+      body { font-size: 16px; }
+      main { padding-top: 48px; }
+
+      .intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+      }
+
+      .photo {
+        width: 96px;
+        height: 96px;
+      }
+
+      h1 { font-size: 36px; }
+      .bio p { font-size: 17px; }
+
+      .entry {
+        grid-template-columns: 1fr;
+        gap: 4px;
+      }
+
+      .when { padding-top: 0; }
+    }
+  </style>
 </head>
 
 <body>
+  <main>
 
-  <div id="top_blackbar"></div>
-
-  <div id="container">
-    <div id="header">
-      <img src="travis-dunlop.jpg" alt="Travis Dunlop" width="200" height="200" class="headshot" />
-      <div class="header_text">
-        <h1>travis dunlop</h1>
-        <p class="tagline">software engineer · brooklyn, ny</p>
-        <a href="https://github.com/TravisDunlop">github</a> •
-        <a href="https://www.linkedin.com/in/travis-dunlop/">linkedin</a>
+    <header class="intro">
+      <img class="photo" src="travis-dunlop.jpg" alt="Travis Dunlop" width="112" height="112" />
+      <div>
+        <h1>Travis Dunlop</h1>
+        <p class="role">Lead Software Engineer · Brooklyn, NY</p>
+        <ul class="links">
+          <li><a href="https://www.linkedin.com/in/travis-dunlop/">LinkedIn</a></li>
+          <li><a href="https://github.com/TravisDunlop">GitHub</a></li>
+        </ul>
       </div>
+    </header>
+
+    <div class="bio">
+      <p>
+        I build the data and software platforms that investment teams rely on to make decisions. I'm currently a Lead Software Engineer at <a href="https://www.vikingglobal.com/">Viking Global Investors</a>, supporting an investment team that manages over $54 billion.
+      </p>
+      <p>
+        For the past decade I've worked where data meets real operations: insurance analytics at Verisk, an indoor vertical farm that grew from 80 to 800 people, and now a global investment firm. The common thread is taking messy, real-world data and turning it into tools people use every day.
+      </p>
     </div>
 
-    <div id="body">
+    <section aria-labelledby="experience">
+      <h2 id="experience">Experience</h2>
+      <ol class="entries">
+        <li class="entry">
+          <div class="when">2023 – Now</div>
+          <div class="what">
+            <h3>Lead Software Engineer <span class="org">· Viking Global Investors</span></h3>
+            <p>Lead development of the data and software platform for a fundamental investment team, including proprietary datasets built from millions of web pages. Joined as a data engineer.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">2019 – 2023</div>
+          <div class="what">
+            <h3>Senior Data Scientist <span class="org">· Bowery Farming</span></h3>
+            <p>First hire focused only on analytics. Built the data pipelines, demand forecasting, computer vision models for crop health, and 100+ dashboards viewed over 60,000 times.</p>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">2015 – 2017</div>
+          <div class="what">
+            <h3>Data Analyst <span class="org">· Verisk Analytics</span></h3>
+            <p>Supported sales and management decisions with data analysis. Promoted within a year to build infrastructure for a new analytics team.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
-      <div class="section">
-        <div class="body_header">
-          <h1>about me</h1>
-        </div>
-        <div class="body_content">
-          <p style="margin-top: 0px;">
-            Hello! I'm a Lead Software Engineer at <a href="https://www.vikingglobal.com/">Viking Global Investors</a>, where I build data and software tools for an investment team managing over $54 billion in assets. Before that, I spent four years as a Senior Data Scientist at Bowery Farming. I was the first person there focused only on analytics, and I was there as the company grew from 80 to 800 people. I started my career as an analyst at <a href="https://www.verisk.com/">Verisk Analytics</a>.
-          </p>
-          <p>
-            I have a master's in Data Science from the <a href="https://bse.eu/">Barcelona Graduate School of Economics</a> and a BS in <a href="https://ieor.berkeley.edu">Industrial Engineering and Operations Research</a> from the <a href="https://www.berkeley.edu">University of California, Berkeley</a>.
-          </p>
-        </div>
-      </div>
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <ul class="entries">
+        <li class="entry">
+          <div class="when">2018</div>
+          <div class="what">
+            <h3>MS, Data Science <span class="org">· Barcelona Graduate School of Economics</span></h3>
+          </div>
+        </li>
+        <li class="entry">
+          <div class="when">2015</div>
+          <div class="what">
+            <h3>BS, Industrial Engineering &amp; Operations Research <span class="org">· UC Berkeley</span></h3>
+          </div>
+        </li>
+      </ul>
+    </section>
 
-      <div class="section">
-        <div class="body_header">
-          <h1>experience</h1>
-        </div>
-        <div class="body_content">
-          <dl>
-            <dt>Lead Software Engineer · Viking Global Investors <span class="dates">2023 – present</span></dt>
-            <dd>Lead development of the data and software platform for an investment team managing over $54 billion. Generate proprietary datasets by scraping millions of web pages, and support analysis of public company performance. Joined in 2023 as a data engineer.</dd>
+    <footer>
+      © 2026 Travis Dunlop
+    </footer>
 
-            <dt>Senior Data Scientist · Bowery Farming <span class="dates">2019 – 2023</span></dt>
-            <dd>First hire focused only on analytics at the indoor vertical farming company. Built 100+ BI dashboards (viewed over 60,000 times), the data pipelines that bring six third-party sources into the warehouse, demand forecasting, and computer vision models that predict crop health.</dd>
-
-            <dt>Data Analyst · Verisk Analytics <span class="dates">2015 – 2017</span></dt>
-            <dd>Supported sales and management decisions with data analysis. Promoted within the first year to build infrastructure for a new analytics team.</dd>
-          </dl>
-        </div>
-      </div>
-
-    </div>
-
-    <div id="footer"></div>
-  </div>
-
-  <div id="bottom_blackbar"></div>
-
+  </main>
 </body>
 
 </html>
