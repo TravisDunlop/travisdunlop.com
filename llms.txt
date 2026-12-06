@@ -1,0 +1,25 @@
+# Travis Dunlop
+
+> Personal site of Travis Dunlop, a Lead Software Engineer in Brooklyn, NY, who builds data and software platforms for investment teams. Currently at Viking Global Investors.
+
+Travis has spent about a decade turning messy, real-world data into tools people use every day:
+
+- Lead Software Engineer, Viking Global Investors (2023 to now): leads the data and software platform for a fundamental investment team, including proprietary datasets built from millions of web pages. Joined as a data engineer.
+- Senior Data Scientist, Bowery Farming (2019 to 2023): first dedicated analytics hire at an indoor vertical farm that grew from 80 to 600 people. Built data pipelines, demand forecasting, computer vision models for crop health, and 100+ dashboards.
+- Data Analyst, Verisk Analytics (2015 to 2017): insurance analytics; promoted within a year to build infrastructure for a new analytics team.
+
+Education: MS in Data Science, Barcelona School of Economics (2018); BS in Industrial Engineering & Operations Research, UC Berkeley (2015).
+
+## Pages
+
+- [Home](https://travisdunlop.com/): bio, experience and education
+
+## Elsewhere
+
+- [LinkedIn](https://www.linkedin.com/in/travis-dunlop/)
+- [GitHub](https://github.com/TravisDunlop)
+
+## Optional
+
+- [PAX Unplugged 2026 guide](https://travisdunlop.com/pax): personal guide to a board game convention
+- [Phone, pen, or peace sign?](https://travisdunlop.com/phonepenpeacesign/): small in-browser image classifier demo

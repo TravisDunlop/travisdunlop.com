@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://travisdunlop.com/sitemap.xml
